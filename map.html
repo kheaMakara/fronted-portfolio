@@ -1,0 +1,346 @@
+﻿<!DOCTYPE html>
+<html lang="km">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ផែនទី | ទេសចរណ៍កម្ពុជា</title>
+    <!-- HTML CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- BOOTSTRAP CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap/bootstrap-5.3.8-dist/css/bootstrap.css">
+    <!-- BOOTSTRAP THEME  -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <!-- MAP CSS -->
+    <link rel="stylesheet" href="assets/css/map.css">
+    <!-- FONT AWESOME FOR ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- BOOTSTRAP ICON -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+</head>
+
+<body>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+            <div class="container py-2">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="assets/image/new_logo_v2.png" alt="Logo" width="45" height="45" class="me-2">
+                    <div class="d-flex flex-column lh-1">
+                        <span class="text-secondary small">ទេសចរណ៍កម្ពុជា</span>
+                    </div>
+                </a>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link rounded-pill px-3" href="index.html">ទំព័រដើម</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle px-3" href="#" role="button"
+                                data-bs-toggle="dropdown">គោលដៅ</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-content dropdown-item" href="siem-reap.html">សៀមរាប</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="phnompenh.html">ភ្នំពេញ</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="kampot.html">កំពត</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="kep.html">កែប</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="prea-sihanouk.html">ព្រះសីហនុ</a>
+                                </li>
+                                <li><a class="dropdown-content dropdown-item" href="battambang.html">បាត់ដំបង</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="mondulkiri.html">មណ្ឌលគិរី</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="koh-kong.html">កោះកុង</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle px-3" href="#" role="button"
+                                data-bs-toggle="dropdown">សេវាកម្ម</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-content dropdown-item" href="hotels.html">សណ្ឋាគារ</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="restaurants.html">ភោជនីយដ្ឋាន</a>
+                                </li>
+                                <li><a class="dropdown-content dropdown-item" href="guide.html">មគ្គុទ្ទេសក៍</a></li>
+                                <li><a class="dropdown-content dropdown-item"
+                                        href="transportation.html">ការដឹកជញ្ជូន</a></li>
+                            </ul>
+                        </li>
+
+
+                        <li class="nav-item"><a class="nav-link px-3" href="vikjittsal.html">វិចិត្រសាល</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="blog.html">ប្លុក</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="review.html">មតិយោបល់</a></li>
+                        <li class="nav-item"><a class="nav-link px-3 active" href="map.html">ផែនទី</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="aboutus.html">អំពីយើង</a></li>
+                    </ul>
+                </div>
+                                                <div class="d-none d-lg-flex align-items-center gap-3">
+
+                    <a href="booking.html" class="btn btn-book-now px-4 py-2 rounded-3 fw-semibold">កក់ឥឡូវនេះ</a>
+                    <a href="register.html" id="header-register-btn" class="btn btn-outline-light px-4 py-2 rounded-3 fw-semibold">ចុះឈ្មោះ</a>
+                    <a href="profile.html" id="header-profile-avatar" class="d-flex align-items-center ms-2" title="ប្រវត្តិរូប" >
+                        <i class="fas fa-user-circle text-white" style="font-size: 38px; transition: 0.3s; opacity: 0.9;" onmouseover="this.style.opacity='1'; this.style.transform='scale(1.05)';" onmouseout="this.style.opacity='0.9'; this.style.transform='scale(1)';"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bg-mixed hero-section position-relative" style="background-image: url('assets/image/map.jpg') !important;">
+            <div class="container text-center text-white position-relative" style="z-index: 2;">
+                <span class="badge rounded-pill px-3 py-2 mb-3" style="background-color: var(--secondary-color) !important; color: var(--primary-color) !important;">ទីតាំងទេសចរណ៍</span>
+                <h1 class="display-4 fw-bold mb-3" data-aos="fade-up">
+                    <span class="text-white">ផែនទី</span><span style="color: var(--secondary-color);">គោលដៅទេសចរណ៍</span>
+                </h1>
+                <p class="lead opacity-75 fs-5 mx-auto" style="max-width: 700px;">ស្វែងរកទីតាំងដ៏អស្ចារ្យទាំង ៨
+                    នៅក្នុងព្រះរាជាណាចក្រកម្ពុជា តាមរយៈផែនទីអន្តរកម្ម</p>
+            </div>
+        </section>
+
+        <!-- ── Cinematic Map Explorer Section ── -->
+        <section class="bg-mixed map-explorer-section py-5">
+            <div class="container">
+                <div class="explorer-hub">
+                    <div class="row g-0">
+                        <!-- Province Menu -->
+                        <div class="col-lg-4">
+                            <div class="province-selector-list" id="provinceSelector">
+                                <div class="selector-item active"
+                                    data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124373.123456789!2d103.856!3d13.361!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3110173800000001%3A0x1ed5490f23072223!2sSiem%20Reap!5e0!3m2!1sen!2skh!4v1714988000000!5m2!1sen!2skh">
+                                    <div class="selector-number">០១</div>
+                                    <div class="selector-info">
+                                        <h6>សៀមរាប</h6>
+                                        <span>តំបន់បេតិកភណ្ឌអង្គរ</span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="selector-item"
+                                    data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125062.24750692736!2d104.8322631742416!3d11.573516568434771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109513dc76a6d47%3A0xe1c110bc307e82!2sPhnom%20Penh!5e0!3m2!1sen!2skh!4v1714988000000!5m2!1sen!2skh">
+                                    <div class="selector-number">០២</div>
+                                    <div class="selector-info">
+                                        <h6>ភ្នំពេញ</h6>
+                                        <span>រាជធានីនៃភាពទាន់សម័យ</span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="selector-item"
+                                    data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3920.0!2d104.181!3d10.61!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109b0!2sKampot!5e0!3m2!1sen!2skh!4v1714988000000!5m2!1sen!2skh">
+                                    <div class="selector-number">០៣</div>
+                                    <div class="selector-info">
+                                        <h6>កំពត</h6>
+                                        <span>ទឹកដីម្រេច និងសម្រស់ធម្មជាតិ</span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="selector-item"
+                                    data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125435.53932785566!2d103.50426541566835!3d10.635889606828828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3108269f6979601d%3A0x8979336186f91f34!2sSihanoukville!5e0!3m2!1sen!2skh!4v1714988000000!5m2!1sen!2skh">
+                                    <div class="selector-number">០៤</div>
+                                    <div class="selector-info">
+                                        <h6>ព្រះសីហនុ</h6>
+                                        <span>ឋានសួគ៌កោះ និងឆ្នេរសមុទ្រ</span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="selector-item"
+                                    data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62479.91427218321!2d107.16817294101146!3d12.449767222378943!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310c950920a40237%3A0x6d9f7830b429147!2sSenmonorom!5e0!3m2!1sen!2skh!4v1714988000000!5m2!1sen!2skh">
+                                    <div class="selector-number">០៥</div>
+                                    <div class="selector-info">
+                                        <h6>មណ្ឌលគិរី</h6>
+                                        <span>ផ្សងព្រេងក្នុងព្រៃ និងភ្នំខ្ពស់</span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="selector-item"
+                                    data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124694.70817006834!2d103.17822938814781!3d13.090623126749817!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310b9123c8969f6f%3A0x1c89f6f6f6f6f6f6!2sBattambang!5e0!3m2!1sen!2skh!4v1714988000000!5m2!1sen!2skh">
+                                    <div class="selector-number">០៦</div>
+                                    <div class="selector-info">
+                                        <h6>បាត់ដំបង</h6>
+                                        <span>ទីក្រុងនៃសិល្បៈ និងវប្បធម៌</span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="selector-item"
+                                    data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3920.0!2d104.3!3d10.48!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310a0!2sKep!5e0!3m2!1sen!2skh!4v1714988000000!5m2!1sen!2skh">
+                                    <div class="selector-number">០៧</div>
+                                    <div class="selector-info">
+                                        <h6>កែប</h6>
+                                        <span>ឆ្នេរស្ងប់ស្ងាត់ និងគ្រឿងសមុទ្រ</span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                                <div class="selector-item"
+                                    data-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d125232.0624021742!2d102.95543163359372!3d11.60337090000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310d7936166a9d1b%3A0x7d6f6f6f6f6f6f6f!2sKoh%20Kong!5e0!3m2!1sen!2skh!4v1714988000000!5m2!1sen!2skh">
+                                    <div class="selector-number">០៨</div>
+                                    <div class="selector-info">
+                                        <h6>កោះកុង</h6>
+                                        <span>ឋានសួគ៌អេកូទេសចរណ៍</span>
+                                    </div>
+                                    <i class="fas fa-chevron-right"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Big Map Display -->
+                        <div class="col-lg-8">
+                            <div class="master-map-display h-100">
+                                <iframe id="mainMapFrame"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124373!2d103.856!3d13.361!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31101738!2sSiem%20Reap!5e0!3m2!1sen!2skh!4v1714988000000!5m2!1sen!2skh"
+                                    allowfullscreen="" loading="lazy" style="min-height: 600px;">
+                                </iframe>
+                                <div class="map-overlay-badge">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                    <span>របៀបមើល៖ ចុចលើខេត្តដើម្បីរុករក</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="footer py-5">
+            <div class="container">
+                <div class="row">
+                    <!-- Column 1: Brand Essence -->
+                    <div class="col-lg-3 mb-5 mb-lg-0">
+                        <div class="footer-brand mb-4">
+                            <img src="assets/image/new_logo_v2.png" alt="Logo" width="60" class="mb-3">
+                            <h5 class="text-white fw-bold">ទេសចរណ៍កម្ពុជា</h5>
+                        </div>
+                        <p class="footer-brand-text">
+                            ស្វែងយល់ពីភាពអស្ចារ្យនៃព្រះរាជាណាចក្រអច្ឆរិយៈ។ យើងខ្ញុំផ្តល់ជូននូវបទពិសោធន៍ទេសចរណ៍ដ៏ល្អបំផុត
+                            ដើម្បីបំពេញក្តីសុបិនរបស់អ្នកនៅក្នុងតំបន់អាសុីអាគ្នេយ៍។
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-telegram"></i></a>
+                            <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Destinations -->
+                    <div class="col-6 col-lg-2 mb-5 mb-lg-0">
+                        <h6 class="footer-title">គោលដៅ</h6>
+                        <ul class="footer-links">
+                            <li><a href="phnompenh.html">ភ្នំពេញ</a></li>
+                            <li><a href="siem-reap.html">សៀមរាប</a></li>
+                            <li><a href="kampot.html">កំពត</a></li>
+                            <li><a href="kep.html">កែប</a></li>
+                            <li><a href="prea-sihanouk.html">ព្រះសីហនុ</a></li>
+                            <li><a href="battambang.html">បាត់ដំបង</a></li>
+                            <li><a href="mondulkiri.html">មណ្ឌលគិរី</a></li>
+                            <li><a href="koh-kong.html">កោះកុង</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Services -->
+                    <div class="col-6 col-lg-2 mb-5 mb-lg-0">
+                        <h6 class="footer-title">សេវាកម្ម</h6>
+                        <ul class="footer-links">
+                            <li><a href="hotels.html">សណ្ឋាគារ</a></li>
+                            <li><a href="restaurants.html">ភោជនីយដ្ឋាន</a></li>
+                            <li><a href="guide.html">មគ្គុទ្ទេសក៍</a></li>
+                            <li><a href="transportation.html">ការដឹកជញ្ជូន</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Contact -->
+                    <div class="col-lg-3 mb-5 mb-lg-0">
+                        <h6 class="footer-title">ទំនាក់ទំនង</h6>
+                        <div class="footer-contact">
+                            <div class="footer-contact-item">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>+៨៥៥ ១២ ២២៣ ៣២២</span>
+                            </div>
+                            <div class="footer-contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>info@cambodiatourism.com</span>
+                            </div>
+                            <div class="footer-contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>ភ្នំពេញ, ព្រះរាជាណាចក្រកម្ពុជា</span>
+                            </div>
+                            <div class="footer-contact-item align-items-start">
+                                <i class="fas fa-clock mt-1"></i>
+                                <div class="d-flex flex-column gap-1">
+                                    <span>ចន្ទ - សុក្រ: ៨:០០ - ១៧:០០</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 5: Discover -->
+                    <div class="col-lg-2">
+                        <h6 class="footer-title">ស្វែងយល់</h6>
+                        <ul class="footer-links">
+                            <li><a href="vikjittsal.html">វិចិត្រសាល</a></li>
+                            <li><a href="blog.html">ប្លុកទេសចរណ៍</a></li>
+                            <li><a href="review.html">មតិយោបល់</a></li>
+                            <li><a href="map.html">ផែនទី</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <hr class="border-white opacity-10 my-5">
+
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center w-100">
+                <p class="mb-0 small text-white-50 m-0" style="line-height: 1; display: flex; align-items: center;">
+                    &copy; ២០២៦ ទេសចរណ៍កម្ពុជារក្សាសិទ្ធិគ្រប់យ៉ាង។
+                </p>
+                <div class="trust-badges mb-0 d-flex align-items-center" style="margin-bottom: 0 !important;">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+            </div>
+        </footer>
+
+        <!-- BOOTSTRAP JAVA -->
+        <script src="assets/css/bootstrap/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+        <!-- AOS ANIMATION -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                duration: 1000,
+                once: true
+            });
+        </script>
+        <script>
+            // ── Map Explorer Logic ──
+            const provinceItems = document.querySelectorAll('.selector-item');
+            const mapFrame = document.getElementById('mainMapFrame');
+
+            if (provinceItems && mapFrame) {
+                provinceItems.forEach(item => {
+                    item.addEventListener('click', function () {
+                        // Remove active class from all
+                        provinceItems.forEach(i => i.classList.remove('active'));
+
+                        // Add active class to clicked
+                        this.classList.add('active');
+
+                        // Update map src
+                        const mapUrl = this.getAttribute('data-map');
+                        if (mapUrl) {
+                            mapFrame.src = mapUrl;
+                        }
+                    });
+                });
+            }
+        </script>
+    
+<script>
+        if (localStorage.getItem('userFullName') || localStorage.getItem('userEmail')) {
+            document.documentElement.classList.add('is-logged-in');
+        }
+    </script>
+</body>
+
+</html>

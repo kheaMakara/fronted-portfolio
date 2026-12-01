@@ -1,0 +1,349 @@
+﻿<!DOCTYPE html>
+<html lang="km">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ផ្ទៀងផ្ទាត់ OTP | ទេសចរណ៍កម្ពុជា</title>
+    <!-- HTML CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- BOOTSTRAP CSS -->
+    <link rel="stylesheet" href="assets/css/bootstrap/bootstrap-5.3.8-dist/css/bootstrap.css">
+    <!-- BOOTSTRAP THEME  -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <!-- FONT AWESOME FOR ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- BOOTSTRAP ICON -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- SWIPER -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- AOS ANIMATION -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+</head>
+
+<body>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+            <div class="container py-2">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="assets/image/new_logo_v2.png" alt="Logo" width="45" height="45" class="me-2">
+                    <div class="d-flex flex-column lh-1">
+                        <span class="text-secondary small">ទេសចរណ៍កម្ពុជា</span>
+                    </div>
+                </a>
+
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                    <ul class="navbar-nav gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link rounded-pill px-3" href="index.html">ទំព័រដើម</a>
+                        </li>
+
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle px-3" href="#" role="button"
+                                data-bs-toggle="dropdown">គោលដៅ</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-content dropdown-item" href="siem-reap.html">សៀមរាប</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="phnompenh.html">ភ្នំពេញ</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="kampot.html">កំពត</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="kep.html">កែប</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="prea-sihanouk.html">ព្រះសីហនុ</a>
+                                </li>
+                                <li><a class="dropdown-content dropdown-item" href="battambang.html">បាត់ដំបង</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="mondulkiri.html">មណ្ឌលគិរី</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="koh-kong.html">កោះកុង</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle px-3" href="#" role="button"
+                                data-bs-toggle="dropdown">សេវាកម្ម</a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-content dropdown-item" href="hotels.html">សណ្ឋាគារ</a></li>
+                                <li><a class="dropdown-content dropdown-item" href="restaurants.html">ភោជនីយដ្ឋាន</a>
+                                </li>
+                                <li><a class="dropdown-content dropdown-item" href="guide.html">មគ្គុទ្ទេសក៍</a></li>
+                                <li><a class="dropdown-content dropdown-item"
+                                        href="transportation.html">ការដឹកជញ្ជូន</a></li>
+                            </ul>
+                        </li>
+
+
+                        <li class="nav-item"><a class="nav-link px-3" href="vikjittsal.html">វិចិត្រសាល</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="blog.html">ប្លុក</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="review.html">មតិយោបល់</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="map.html">ផែនទី</a></li>
+                        <li class="nav-item"><a class="nav-link px-3" href="aboutus.html">អំពីយើង</a></li>
+                    </ul>
+                </div>
+                                                <div class="d-none d-lg-flex align-items-center gap-3">
+
+                    <a href="booking.html" class="btn btn-book-now px-4 py-2 rounded-3 fw-semibold">កក់ឥឡូវនេះ</a>
+                    <a href="register.html" id="header-register-btn" class="btn btn-outline-light px-4 py-2 rounded-3 fw-semibold">ចុះឈ្មោះ</a>
+                    <a href="profile.html" id="header-profile-avatar" class="d-flex align-items-center ms-2" title="ប្រវត្តិរូប" >
+                        <i class="fas fa-user-circle text-white" style="font-size: 38px; transition: 0.3s; opacity: 0.9;" onmouseover="this.style.opacity='1'; this.style.transform='scale(1.05)';" onmouseout="this.style.opacity='0.9'; this.style.transform='scale(1)';"></i>
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="bg-mixed auth-wrapper">
+        <div class="container d-flex justify-content-center">
+            <div class="auth-card d-flex flex-column flex-md-row" style="max-width: 800px;" data-aos="fade-up" data-aos-delay="100">
+                <!-- Image Side -->
+                <div class="auth-img-side col-md-5">
+                    <h2 class="auth-title text-white mb-3">ផ្ទៀងផ្ទាត់<span>គណនី</span></h2>
+                    <p class="mb-4">ដើម្បីសុវត្ថិភាពគណនីរបស់អ្នក សូមធ្វើការផ្ទៀងផ្ទាត់លេខកូដ OTP ។</p>
+                    <div class="my-4 text-center w-100">
+                        <div class="vignette-wrapper shadow w-100">
+                            <img src="assets/image/home-bg.png" alt="Angkor Wat" style="height: 300px; width: 100%; object-fit: cover; display: block; border-radius: 20px;">
+                        </div>
+                    </div>
+                    <div class="mt-auto">
+                        <div class="d-flex gap-2 flex-wrap">
+                            <a href="login.html" class="btn btn-primary rounded-pill px-4"><i class="fas fa-sign-in-alt me-2"></i> ចូលគណនី</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Form Side -->
+                <div class="auth-form-side col-md-7">
+                    <div class="mb-4">
+                        <h3 class="auth-title mb-1">បញ្ចូលលេខកូដ <span>OTP</span></h3>
+                        <p class="text-white-50">យើងបានផ្ញើលេខកូដ ៦ ខ្ទង់ទៅកាន់អ៊ីម៉ែលរបស់អ្នក។</p>
+                    </div>
+                    <form action="login.html">
+                        <div class="mb-4">
+                            <label class="form-label">លេខកូដបញ្ជាក់ (OTP)</label>
+                            <div class="d-flex gap-2 justify-content-between">
+                                <input type="text" class="form-control text-center fs-4 fw-bold otp-input" maxlength="1" style="width: 50px; height: 55px; padding: 0;">
+                                <input type="text" class="form-control text-center fs-4 fw-bold otp-input" maxlength="1" style="width: 50px; height: 55px; padding: 0;">
+                                <input type="text" class="form-control text-center fs-4 fw-bold otp-input" maxlength="1" style="width: 50px; height: 55px; padding: 0;">
+                                <input type="text" class="form-control text-center fs-4 fw-bold otp-input" maxlength="1" style="width: 50px; height: 55px; padding: 0;">
+                                <input type="text" class="form-control text-center fs-4 fw-bold otp-input" maxlength="1" style="width: 50px; height: 55px; padding: 0;">
+                                <input type="text" class="form-control text-center fs-4 fw-bold otp-input" maxlength="1" style="width: 50px; height: 55px; padding: 0;">
+                            </div>
+                            <div class="text-end mt-2">
+                                <a href="#" class="small auth-link">ផ្ញើលេខកូដឡើងវិញ</a>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-auth mb-4">បញ្ជាក់ និង បន្ត</button>
+                    </form>
+                    <div class="mt-4 text-center d-flex justify-content-center gap-3">
+                        <p class="small text-white-50 mb-0">ត្រឡប់ទៅ <a href="index.html" class="auth-link">ទំព័រដើម</a></p>
+                        <span class="text-white-50">|</span>
+                        <p class="small text-white-50 mb-0">ត្រឡប់ទៅ <a href="register.html" class="auth-link">ចុះឈ្មោះវិញ</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Column 1: Brand Essence -->
+                <div class="col-lg-3 mb-5 mb-lg-0">
+                    <div class="footer-brand mb-4">
+                        <img src="assets/image/new_logo_v2.png" alt="Logo" width="60" class="mb-3">
+                        <h5 class="text-white fw-bold">ទេសចរណ៍កម្ពុជា</h5>
+                    </div>
+                    <p class="footer-brand-text">
+                        ស្វែងយល់ពីភាពអស្ចារ្យនៃព្រះរាជាណាចក្រអច្ឆរិយៈ។ យើងខ្ញុំផ្តល់ជូននូវបទពិសោធន៍ទេសចរណ៍ដ៏ល្អបំផុត
+                        ដើម្បីបំពេញក្តីសុបិនរបស់អ្នកនៅក្នុងតំបន់អាសុីអាគ្នេយ៍។
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-btn"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Destinations -->
+                <div class="col-6 col-lg-2 mb-5 mb-lg-0">
+                    <h6 class="footer-title">គោលដៅ</h6>
+                    <ul class="footer-links">
+                        <li><a href="phnompenh.html">ភ្នំពេញ</a></li>
+                        <li><a href="siem-reap.html">សៀមរាប</a></li>
+                        <li><a href="kampot.html">កំពត</a></li>
+                        <li><a href="kep.html">កែប</a></li>
+                        <li><a href="prea-sihanouk.html">ព្រះសីហនុ</a></li>
+                        <li><a href="battambang.html">បាត់ដំបង</a></li>
+                        <li><a href="mondulkiri.html">មណ្ឌលគិរី</a></li>
+                        <li><a href="koh-kong.html">កោះកុង</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Services -->
+                <div class="col-6 col-lg-2 mb-5 mb-lg-0">
+                    <h6 class="footer-title">សេវាកម្ម</h6>
+                    <ul class="footer-links">
+                        <li><a href="hotels.html">សណ្ឋាគារ</a></li>
+                        <li><a href="restaurants.html">ភោជនីយដ្ឋាន</a></li>
+                        <li><a href="guide.html">មគ្គុទ្ទេសក៍</a></li>
+                        <li><a href="transportation.html">ការដឹកជញ្ជូន</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact -->
+                <div class="col-lg-3 mb-5 mb-lg-0">
+                    <h6 class="footer-title">ទំនាក់ទំនង</h6>
+                    <div class="footer-contact">
+                        <div class="footer-contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+៨៥៥ ១២ ២២៣ ៣២២</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@cambodiatourism.com</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>ភ្នំពេញ, ព្រះរាជាណាចក្រកម្ពុជា</span>
+                        </div>
+                        <div class="footer-contact-item align-items-start">
+                            <i class="fas fa-clock mt-1"></i>
+                            <div class="d-flex flex-column gap-1">
+                                <span>ចន្ទ - សុក្រ: ៨:០០ - ១៧:០០</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 5: Discover -->
+                <div class="col-lg-2">
+                    <h6 class="footer-title">ស្វែងយល់</h6>
+                    <ul class="footer-links">
+                        <li><a href="vikjittsal.html">វិចិត្រសាល</a></li>
+                        <li><a href="blog.html">ប្លុកទេសចរណ៍</a></li>
+                        <li><a href="review.html">មតិយោបល់</a></li>
+                        <li><a href="map.html">ផែនទី</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="border-white opacity-10 my-5">
+
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center w-100">
+                <p class="mb-0 small text-white-50 m-0" style="line-height: 1; display: flex; align-items: center;">
+                    &copy; ២០២៦ ទេសចរណ៍កម្ពុជារក្សាសិទ្ធិគ្រប់យ៉ាង។
+                </p>
+                <div class="trust-badges mb-0 d-flex align-items-center" style="margin-bottom: 0 !important;">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOOTSTRAP JAVA -->
+    <script src="assets/css/bootstrap/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1200, once: true });
+    </script>
+    <script>
+        // OTP Auto-focus and Navigation
+        const inputs = document.querySelectorAll('.otp-input');
+        
+        inputs.forEach((input, index) => {
+            // Focus the first input on load
+            if (index === 0) input.focus();
+            
+            input.addEventListener('input', (e) => {
+                const val = e.target.value;
+                // Allow only digits
+                if (!/^[0-9]$/.test(val)) {
+                    e.target.value = '';
+                    return;
+                }
+                
+                // Auto-focus next input
+                if (val && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            });
+            
+            input.addEventListener('keydown', (e) => {
+                // Backspace key
+                if (e.key === 'Backspace') {
+                    if (input.value === '') {
+                        if (index > 0) {
+                            inputs[index - 1].focus();
+                            inputs[index - 1].value = '';
+                        }
+                    } else {
+                        input.value = '';
+                    }
+                    e.preventDefault();
+                }
+            });
+            
+            // Paste event to support pasting 6-digit code
+            input.addEventListener('paste', (e) => {
+                const data = e.clipboardData.getData('text');
+                if (data.length === inputs.length && /^\d+$/.test(data)) {
+                    inputs.forEach((inp, idx) => {
+                        inp.value = data[idx];
+                    });
+                    inputs[inputs.length - 1].focus();
+                    e.preventDefault();
+                }
+            });
+        });
+
+        // OTP Verification and redirection logic
+        document.querySelector('form').addEventListener('submit', function (e) {
+            const otpCode = Array.from(inputs).map(inp => inp.value).join('');
+            if (otpCode.length < 6) {
+                alert("សូមបញ្ចូលលេខកូដ OTP ឱ្យបានគ្រប់ ៦ ខ្ទង់!");
+                e.preventDefault();
+                return;
+            }
+
+            const tempName = localStorage.getItem('tempUserFullName');
+            const tempEmail = localStorage.getItem('tempUserEmail');
+            const tempResetEmail = localStorage.getItem('tempResetEmail');
+
+            if (tempResetEmail) {
+                // Password Reset Flow
+                alert("ការផ្ទៀងផ្ទាត់ OTP ជោគជ័យ! អ្នកបានចូលគណនីដោយជោគជ័យ។");
+                localStorage.setItem('userFullName', 'User');
+                localStorage.setItem('userEmail', tempResetEmail);
+                localStorage.removeItem('tempResetEmail');
+                e.preventDefault();
+                window.location.href = 'index.html';
+                return;
+            } else {
+                // Registration Flow
+                if (tempName) {
+                    localStorage.setItem('userFullName', tempName);
+                    localStorage.removeItem('tempUserFullName');
+                } else {
+                    localStorage.setItem('userFullName', 'ភ្ញៀវកិត្តិយស');
+                }
+                if (tempEmail) {
+                    localStorage.setItem('userEmail', tempEmail);
+                    localStorage.removeItem('tempUserEmail');
+                } else {
+                    localStorage.setItem('userEmail', 'guest@cambodiatourism.com');
+                }
+                alert("ការផ្ទៀងផ្ទាត់ OTP ទទួលបានជោគជ័យ! គណនីរបស់អ្នកត្រូវបានបង្កើតឡើងដោយជោគជ័យ។");
+            }
+        });
+    </script>
+    
+<script>
+        if (localStorage.getItem('userFullName') || localStorage.getItem('userEmail')) {
+            document.documentElement.classList.add('is-logged-in');
+        }
+    </script>
+</body>
+
+</html>
